@@ -1,0 +1,9 @@
+# Data files
+data/*.csv
+data/**/*.csv
+data/**/*.zip
+data/zips/
+
+# Or ignore entire data directory (uncomment if you want to ignore everything in data/)
+# data/
+
