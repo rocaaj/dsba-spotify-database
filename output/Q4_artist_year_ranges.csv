@@ -1,0 +1,5 @@
+artist_type,track_count,avg_danceability,avg_energy,avg_loudness,avg_speechiness,avg_acousticness,avg_instrumentalness,avg_liveness,avg_valence,avg_tempo
+New Artist (2015+),46539,0.6485,0.6307,-7.77,0.1146,0.2927,0.113819,0.1858,0.4903,121.37
+Modern Artist (2000-2014),111123,0.6049,0.6720,-7.01,0.0869,0.2758,0.072338,0.2032,0.5405,122.33
+Classic Artist (1980-1999),177593,0.5761,0.6055,-9.61,0.0958,0.3354,0.067283,0.2166,0.5732,120.98
+Vintage Artist (Pre-1980),251415,0.5208,0.4233,-12.49,0.1174,0.6367,0.164166,0.2220,0.5542,114.45

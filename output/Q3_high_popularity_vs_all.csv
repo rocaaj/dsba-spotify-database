@@ -1,0 +1,3 @@
+track_group,track_count,avg_danceability,avg_energy,avg_loudness,avg_speechiness,avg_acousticness,avg_instrumentalness,avg_liveness,avg_valence,avg_tempo
+High Popularity (>90th percentile),57994,0.6206,0.6361,-7.45,0.0903,0.2874,0.048075,0.1863,0.5287,121.10
+All Tracks (for comparison),586672,0.5636,0.5420,-10.21,0.1049,0.4499,0.113451,0.2139,0.5523,118.46
